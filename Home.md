@@ -4,7 +4,7 @@ This example will be based on [Medium](medium.com)
 
 Momentum, a Medium clone, is a website where users can share travel destinations, recommendations, and interact with other travelers' posts.
 
-# Feature List
+# [Feature List](https://github.com/Bsnernier/Momentum/wiki/MVP-Feature-List)
 
 List of features needed for the minimum viable product, MVP
 
