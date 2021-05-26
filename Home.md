@@ -8,3 +8,6 @@ Momentum, a Medium clone, is a website where users can share travel destinations
 
 List of features needed for the minimum viable product, MVP
 
+# [User Stories](https://github.com/Bsnernier/Momentum/wiki/User-Stories)
+
+List of user stories for each feature and their respective acceptance criteria
