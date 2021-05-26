@@ -1,4 +1,4 @@
-### Users 
+# Users 
 ## Sign Up 
 > * As a new visitor/ unauthorized user, I want to be able to sign-up for the new website.
 >> * When I am on the /login page:
@@ -28,7 +28,7 @@
 >> * While on any page on the site
 >>> * I can logout and be redirected to the home page for the most recent stories.
 
-### Stories 
+# Stories 
 
 ## Creating Momentum stories
 > * As a logged in user, I want to be able to submit a picture, with a location, and a story about my experience there.
