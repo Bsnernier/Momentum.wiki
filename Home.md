@@ -1,6 +1,6 @@
 ## Welcome to the Momentum wiki!
 
-This example will be based on [Medium](medium.com)
+This example will be based on [Medium](https://medium.com/)
 
 Momentum, a Medium clone, is a website where users can share travel destinations, recommendations, and interact with other travelers' posts.
 
