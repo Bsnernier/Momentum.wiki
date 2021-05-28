@@ -4,7 +4,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Comments 
 * A logged-in user may delete one of their own comments without causing a redirect/refresh
-> * POST `/stories/:id/comments/` --- POST route to comment on specific story
+> * POST `/stories/:id/comments/:id` --- POST route to comment on specific story
 > * DELETE  `/stories/:id/comments/:id` --- DELETE route to remove a user’s comment on a specific story
 
 # Likes 
