@@ -15,3 +15,8 @@ List of user stories for each feature and their respective acceptance criteria
 # [Database Schema](https://github.com/Bsnernier/Momentum/wiki/Database-Schema)
 
 Schema of the PostgresQL database
+
+# [API Routes](https://github.com/Bsnernier/Momentum/wiki/API-Routes)
+
+Schema of the PostgresQL database
+
