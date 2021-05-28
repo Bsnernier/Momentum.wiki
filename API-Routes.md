@@ -16,5 +16,5 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Follows
 * A logged-in user may follow or unfollow another user with visible confirmation without causing a redirect/refresh 
-> * POST `/user/:id/followers/` --- POST to add a followers’ from followers’ list (follow someone)
-> * DELETE `/user/:id/followers/` --- DELETE to delete a followers’ from followers’ list (unfollow someone)
+> * POST `/users/:id/followers/` --- POST to add a followers’ from followers’ list (follow someone)
+> * DELETE `/users/:id/followers/` --- DELETE to delete a followers’ from followers’ list (unfollow someone)
