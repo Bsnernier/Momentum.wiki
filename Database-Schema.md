@@ -50,3 +50,14 @@
 * `commentId` references `comments` table.
 * Unique index on `[userId, storiesId]`
 * Unique index on `[userId, commentId]`
+
+# `followers`
+| column name | data type |      details        |
+|-------------|-----------|---------------------|
+| id          | integer   | not null, primary key|
+| userId      | integer   | not null, foreignKey, indexed|
+| followersId | integer   | not null, foreignKey, indexed|            
+* `userId` references `users` table.
+* `followersId` references `users` table.
+* Index on `[userId, follwersId]`
+
