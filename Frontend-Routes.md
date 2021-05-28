@@ -51,14 +51,15 @@ The page displays the stories belonging to the people the user followed, and the
 * `DELETE /users/:id/followers/:id`
 * `POST /users/:id/followers/:id`
 
-## `/stories/:id/comments`
+## `/comments`
 ### Comment page
 This page displays a form and a logged in user can post a new comment for a specific story.
-* `GET /`
-* `POST /:id/`
+* `GET /` --- this is how we get all the comments
+* `GET /new/` --- this is how we get to new comment creation
+* `POST /new/` --- this will post and redirect to all comments, but we see this comment at the top
 
 ## `/post`
 ### Post stories page
 This page displays a form and logged in users can post their own stories, pictures and place name.
-* `GET /`
+* `GET /new/` --- this is how we get to new post creation
 * `POST /new`
