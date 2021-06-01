@@ -3,6 +3,8 @@
 |-------------|-----------|---------------------|
 | id          | integer   | not null, primary key|
 | username    | string    | not null, unique |
+| firstName   | string    | not null |
+| lastName    | string    | not null |
 | email | string | not null, unique, indexed |
 | password | binary(hashed) | not null |
 | created_at | datetime | not null |
