@@ -4,10 +4,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Likes 
 * A logged-in user may like or unlike a story or comment with visible confirmation without causing a redirect/refresh.
-> * POST `/api/stories/:id/users/:id/likes` --- POST route to increase a specific story’s likes
-> * POST `/api/stories/:id/comments/:id/likes` --- POST route to increase likes on a story’s specific comment
-> * DELETE `/api/stories/:id/users/:id/likes` --- DELETE route to decrease a specific story’s likes
-> * DELETE `/api/stories/:id/comments/:id/likes` --- DELETE route to decrease likes on a story’s specific comment
+> * POST `/api/stories/:id/likes` --- POST route to increase a specific story’s likes
+> * POST `/api/stories/:id/comments/:commentId/likes` --- POST route to increase likes on a story’s specific comment
+> * DELETE `/api/stories/:id/likes` --- DELETE route to decrease a specific story’s likes
+> * DELETE `/api/stories/:id/comments/:commentId/likes` --- DELETE route to decrease likes on a story’s specific comment
 
 # Follows
 * A logged-in user may follow or unfollow another user with visible confirmation without causing a redirect/refresh 
