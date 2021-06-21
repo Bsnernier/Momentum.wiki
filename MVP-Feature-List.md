@@ -22,6 +22,10 @@ Momentum, a Medium clone, is a website where users can share travel destinations
 > * Logged in users can edit and delete their own comments
 > * All users can view comments on Momentum stories.
 
+# 5. Momentum Likes
+> * Logged in users can like travel stories/blog posts and comments
+> * Logged in users can remove their own like from Momentum stories and comments
+> * All users can see number of likes on Momentum stories and comments
 
 # 6. Production README
 > * Brief explanation of what the app is and does.
@@ -32,10 +36,3 @@ Momentum, a Medium clone, is a website where users can share travel destinations
 > * Discussion of two features that show off the team's technical abilities
 > * Discussion of both challenges faced and the way the team solved them
 > * Code snippets to highlight the best code
-
-# 7. Bonus Features
-> *  Momentum Likes
->> * Logged in users can like travel stories/blog posts and comments
->> * Logged in users can remove their own like from Momentum stories and comments
->> * All users can see number of likes on Momentum stories and comments
-
